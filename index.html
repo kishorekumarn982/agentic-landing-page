@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura — Modern SaaS Landing Page</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Ambient Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                Aura
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="btn btn-secondary nav-btn">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge"><span class="badge-icon"><i class="fa-solid fa-circle-nodes"></i></span> Introducing Aura AI 2.0</div>
+                <h1 class="hero-title">Design beautiful digital futures, <span class="gradient-text">effortlessly.</span></h1>
+                <p class="hero-desc">Elevate your brand with the next-generation workflow platform. Aura brings your entire creative suite into one blazing-fast, glassy collaborative workspace.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Start Free Trial <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-secondary">Explore Services <i class="fa-solid fa-circle-play"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">99.8%</span>
+                        <span class="stat-label">Uptime SLA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">45M+</span>
+                        <span class="stat-label">Downloads</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">4.9/5</span>
+                        <span class="stat-label">User Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-dashboard">
+                    <div class="dashboard-header">
+                        <div class="dash-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="dash-search">aura.studio/workspace</div>
+                    </div>
+                    <div class="dashboard-body">
+                        <div class="dash-sidebar">
+                            <div class="side-item active"><i class="fa-solid fa-chart-pie"></i></div>
+                            <div class="side-item"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="side-item"><i class="fa-solid fa-users"></i></div>
+                            <div class="side-item"><i class="fa-solid fa-gear"></i></div>
+                        </div>
+                        <div class="dash-main">
+                            <div class="dash-grid-top">
+                                <div class="mini-card glass-card">
+                                    <span class="mini-label">Active Users</span>
+                                    <div class="mini-val">12,482</div>
+                                    <span class="mini-change up"><i class="fa-solid fa-arrow-trend-up"></i> +14.2%</span>
+                                </div>
+                                <div class="mini-card glass-card">
+                                    <span class="mini-label">Conversion Rate</span>
+                                    <div class="mini-val">4.82%</div>
+                                    <span class="mini-change up"><i class="fa-solid fa-arrow-trend-up"></i> +2.1%</span>
+                                </div>
+                            </div>
+                            <div class="dash-chart-card glass-card">
+                                <div class="chart-header">
+                                    <span>Analytics Overview</span>
+                                    <span class="chart-legend"><span class="legend-dot"></span> Growth</span>
+                                </div>
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="--height: 40%"></div>
+                                    <div class="chart-bar" style="--height: 60%"></div>
+                                    <div class="chart-bar" style="--height: 50%"></div>
+                                    <div class="chart-bar" style="--height: 85%"></div>
+                                    <div class="chart-bar" style="--height: 70%"></div>
+                                    <div class="chart-bar" style="--height: 95%"></div>
+                                    <div class="chart-bar" style="--height: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Supercharged Features</span>
+                <h2 class="section-title">Engineered for modern teams</h2>
+                <p class="section-subtitle">Experience a fluid workflow with cutting-edge tools built to minimize overhead and maximize creative output.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">Real-time Rendering</h3>
+                    <p class="feature-text">Preview and compile complex high-fidelity vector graphics and animations instantly as you edit, directly in your browser.</p>
+                    <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-circle-nodes"></i>
+                    </div>
+                    <h3 class="feature-title">Intelligent Automation</h3>
+                    <p class="feature-text">Automate repetitive layout tasks, image optimizations, and asset packaging with smart machine-learning assisted pipelines.</p>
+                    <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="feature-title">Enterprise Security</h3>
+                    <p class="feature-text">Rest easy with SOC2-certified infrastructure, end-to-end encryption for collaborative drafts, and fine-grained access controls.</p>
+                    <a href="#services" class="feature-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-visual">
+                <div class="about-visual-container">
+                    <div class="glass-floating-card top-left glass-card">
+                        <div class="avatar-group">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80" alt="Team member" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80" alt="Team member" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80" alt="Team member" class="avatar">
+                            <div class="avatar-more">+8</div>
+                        </div>
+                        <span class="avatar-group-label">Collaborators online</span>
+                    </div>
+                    <div class="glass-floating-card bottom-right glass-card">
+                        <div class="success-alert">
+                            <i class="fa-solid fa-circle-check success-icon"></i>
+                            <div>
+                                <div class="alert-title">Deployment Success</div>
+                                <div class="alert-time">Just now via Aura Cloud</div>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&fit=crop&q=80" alt="Team collaborating" class="about-main-image">
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">Designed to liberate your creative flow</h2>
+                <p class="about-paragraph">At Aura, we believe software should feel like second nature. Our mission is to dissolve technical boundaries so you can focus entirely on craft. We build intuitive, aesthetically refined, and lightning-fast collaboration frameworks.</p>
+                <p class="about-paragraph">Over a decade, we have partnered with innovative startups and Fortune 100 leaders to streamline engineering pipelines, elevate product design, and craft digital experiences that capture the imagination.</p>
+                
+                <div class="about-list">
+                    <div class="about-list-item">
+                        <span class="list-icon"><i class="fa-solid fa-check"></i></span>
+                        <div>
+                            <h4>Aesthetic & Minimalist Design</h4>
+                            <p>Crafted to prevent cognitive overload and promote focus.</p>
+                        </div>
+                    </div>
+                    <div class="about-list-item">
+                        <span class="list-icon"><i class="fa-solid fa-check"></i></span>
+                        <div>
+                            <h4>Performance-First Architecture</h4>
+                            <p>Engineered in Rust and WASM for ultra-low latency operations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Capabilities</span>
+                <h2 class="section-title">All-in-one ecosystem</h2>
+                <p class="section-subtitle">Unlock full-stack creative services that scale seamlessly with your requirements. We empower you from concept to cloud.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card">
+                    <div class="service-header-row">
+                        <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                        <span class="service-num">01</span>
+                    </div>
+                    <h3 class="service-title">UI/UX Craftsmanship</h3>
+                    <p class="service-text">We create pixel-perfect, highly immersive interfaces, complete with interactive prototyping, user journey mapping, and comprehensive design systems.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Figma-native design systems</li>
+                        <li><i class="fa-solid fa-check"></i> Interaction design & microcopy</li>
+                        <li><i class="fa-solid fa-check"></i> Cognitive accessibility (WCAG)</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass-card">
+                    <div class="service-header-row">
+                        <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                        <span class="service-num">02</span>
+                    </div>
+                    <h3 class="service-title">Frontend Engineering</h3>
+                    <p class="service-text">Our engineering team translates beautiful blueprints into robust, accessible, and blindingly fast web applications with semantic codebases.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> React, Next.js & Svelte expertise</li>
+                        <li><i class="fa-solid fa-check"></i> Tailored CSS/SCSS architecture</li>
+                        <li><i class="fa-solid fa-check"></i> 100% Lighthouse performance scores</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass-card">
+                    <div class="service-header-row">
+                        <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <span class="service-num">03</span>
+                    </div>
+                    <h3 class="service-title">Growth & Brand Strategy</h3>
+                    <p class="service-text">Amplify your market penetration with analytical, SEO-focused campaigns, creative storytelling, and tailored conversion optimization models.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Search Engine Optimization (SEO)</li>
+                        <li><i class="fa-solid fa-check"></i> A/B Testing & User Analytics</li>
+                        <li><i class="fa-solid fa-check"></i> Identity & Logo Architecture</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Reviews</span>
+                <h2 class="section-title">Loved by industry leaders</h2>
+                <p class="section-subtitle">Hear from the design directors, founders, and engineers who have supercharged their products using Aura.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Implementing Aura has completely revolutionized how our design and development teams collaborate. Hand-off friction has been completely eliminated. The performance gains alone are well worth the switch."</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&fit=crop&q=80" alt="Sarah Jenkins" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Sarah Jenkins</h4>
+                            <span class="user-role">VP of Product, LinearFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The glassy visual interface is an absolute pleasure to interact with daily. Aura's smart automated rendering engine saves our agency at least 15 engineering hours per project. Highly recommended!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&fit=crop&q=80" alt="Marcus Chen" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Marcus Chen</h4>
+                            <span class="user-role">Creative Director, Prism Agency</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a technical founder, finding design tools that align with a structured engineering model is incredibly rare. Aura's component-first workflow feels natural and scales incredibly well."</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&fit=crop&q=80" alt="Elena Rostova" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Elena Rostova</h4>
+                            <span class="user-role">CTO & Co-founder, SyncBase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-box glass-card">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="contact-title">Let's craft something remarkable</h2>
+                    <p class="contact-desc">Ready to elevate your workflow? Drop us a message. Our team of product experts is ready to tailor a solution for your creative ecosystem.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <span class="detail-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <h5>Email Us</h5>
+                                <p>hello@aura.studio</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="detail-icon"><i class="fa-solid fa-phone"></i></span>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p>+1 (555) 234-5678</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="detail-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <h5>Visit HQ</h5>
+                                <p>458 Ether Way, San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully (Demo Mode).');">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name</label>
+                                <input type="text" id="first-name" class="form-control" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name</label>
+                                <input type="text" id="last-name" class="form-control" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Select Service</label>
+                            <div class="select-wrapper">
+                                <select id="service" class="form-control">
+                                    <option value="saas">Aura AI Suite Enterprise</option>
+                                    <option value="design">UI/UX Design Craftsmanship</option>
+                                    <option value="engineering">Frontend Engineering</option>
+                                    <option value="consulting">General Consultation</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" class="form-control" placeholder="Tell us about your project or workspace requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand-column">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                    Aura
+                </a>
+                <p class="footer-brand-desc">The unified visual ecosystem designed to empower creative engineering and modern, beautiful product flows.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-figma"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4 class="footer-title">Platform</h4>
+                <ul class="footer-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Pricing Plan</a></li>
+                    <li><a href="#">Changelog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column">
+                <h4 class="footer-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Our Careers</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                    <li><a href="#">Blog Feed</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter-column">
+                <h4 class="footer-title">Join our newsletter</h4>
+                <p class="newsletter-desc">Keep up with updates on performance improvements, features, and workflow patterns.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" class="form-control newsletter-input" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary btn-icon-only"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="copyright">&copy; 2026 Aura Studio Inc. All rights reserved. Built with CSS Grid, Flexbox, and modern Web Standards.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
